@@ -57,12 +57,10 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
     <>
       <link rel="stylesheet" href={sellingPlanStyle} />
       <div
-        className="mx-auto 
-    flex flex-col md:flex-row w-[1080px] max-w-[75%] py-8  justify-start justify-items-stretch items-stretch
-     gap-16  md:px-8"
+        className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-8 px-4 py-8 sm:px-6 md:grid-cols-2 md:gap-12 lg:px-8"
       >
-        <BuyBoxImages className="flex-1 order-2" product={product} />
-        <div className="flex flex-col gap-4 flex-1 order-1">
+        <BuyBoxImages className="min-w-0" product={product} />
+        <div className="flex min-w-0 flex-col gap-4">
           <BuyBoxTitle title={product.title} />
           <BuyBoxSocialProof />
           <BuyBoxPrice
@@ -103,7 +101,6 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
             </>
           )}
 
-          <BuyBoxDescription description={product.descriptionHtml} />
           <BuyBoxCTA
             selectedVariant={product.selectedVariant as ProductVariant}
             selectedSellingPlan={selectedSellingPlan}
@@ -112,6 +109,7 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
                 ?.value || 'Add To Cart!'
             }
           />
+          <BuyBoxDescription description={product.descriptionHtml} />
         </div>
       </div>
     </>
