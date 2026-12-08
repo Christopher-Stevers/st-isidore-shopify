@@ -59,7 +59,7 @@ const ImageGallery: React.FC<ImageGalleryProps> = ({
       </div>
 
       {images.length > 1 && (
-        <div className="grid grid-cols-3 gap-2 sm:grid-cols-5 md:gap-3">
+        <div className="flex gap-2 overflow-x-auto p-1 md:grid md:grid-cols-5 md:gap-3 md:overflow-visible">
           {images.map((imageUrl, index) => {
             return (
               <button
@@ -68,7 +68,7 @@ const ImageGallery: React.FC<ImageGalleryProps> = ({
                 aria-pressed={activeIndex === index}
                 onClick={() => handleThumbnailClick(index)}
                 className={clsx(
-                  'aspect-square w-full overflow-hidden rounded-md border transition-all duration-200 ease-in-out focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
+                  'aspect-square w-16 shrink-0 overflow-hidden rounded-md md:w-full border transition-all duration-200 ease-in-out focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
                   'hover:border-primary/80', // Subtle hover border
                   activeIndex === index
                     ? 'border-primary ring-2 ring-primary ring-offset-2' // Selected state
