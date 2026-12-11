@@ -57,12 +57,9 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
     <>
       <link rel="stylesheet" href={sellingPlanStyle} />
       <div
-        className="mx-auto 
-    flex flex-col md:flex-row w-[1080px] max-w-[75%] py-8  justify-start justify-items-stretch items-stretch
-     gap-16  md:px-8"
+        className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 px-4 py-8 sm:px-6 md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-12 md:gap-y-4 lg:px-8"
       >
-        <BuyBoxImages className="flex-1 order-2" product={product} />
-        <div className="flex flex-col gap-4 flex-1 order-1">
+        <div className="flex min-w-0 flex-col gap-4 md:col-start-2 md:row-start-1">
           <BuyBoxTitle title={product.title} />
           <BuyBoxSocialProof />
           <BuyBoxPrice
@@ -70,6 +67,12 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
             selectedSellingPlan={selectedSellingPlan}
           />
 
+        </div>
+        <BuyBoxImages
+          className="min-w-0 md:col-start-1 md:row-start-1 md:row-span-2"
+          product={product}
+        />
+        <div className="flex min-w-0 flex-col gap-4 md:col-start-2 md:row-start-2">
           {!onlyDefaultVariant && !hideHalfPigSelector && (
             <VariantSelector
               handle={product.handle}
@@ -103,7 +106,6 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
             </>
           )}
 
-          <BuyBoxDescription description={product.descriptionHtml} />
           <BuyBoxCTA
             selectedVariant={product.selectedVariant as ProductVariant}
             selectedSellingPlan={selectedSellingPlan}
@@ -112,6 +114,7 @@ const BuyBox = ({product, variants, selectedSellingPlan}: BuyBoxProps) => {
                 ?.value || 'Add To Cart!'
             }
           />
+          <BuyBoxDescription description={product.descriptionHtml} />
         </div>
       </div>
     </>

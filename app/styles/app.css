@@ -848,3 +848,47 @@ main,
   font-size: 1.5rem;
   margin-bottom: 1rem;
 }
+
+.product-description {
+  overflow-wrap: anywhere;
+}
+
+.product-description :where(p, ul, ol, h2, h3, h4, blockquote) {
+  margin: 0 0 1rem;
+}
+
+.product-description :where(ul, ol) {
+  padding-left: 1.5rem;
+}
+
+.product-description ul {
+  list-style: disc;
+}
+
+.product-description ol {
+  list-style: decimal;
+}
+
+.product-description li + li {
+  margin-top: 0.5rem;
+}
+
+.product-description :where(h2, h3, h4) {
+  font-family: inherit;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.product-description :where(strong, b) {
+  font-weight: 600;
+}
+
+.product-description a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.product-description > :last-child {
+  margin-bottom: 0;
+}
