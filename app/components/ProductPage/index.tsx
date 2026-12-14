@@ -1,3 +1,4 @@
+import {farmFreshOfferConfig} from '~/lib/farmFreshOffer';
 import {porkOfferConfig} from '~/lib/porkOffers';
 import Claims from "../SharedMarketing/Claims";
 import BuyBox, { type BuyBoxProps } from "./BuyBox";
@@ -13,7 +14,7 @@ const Product = () => {
         variants={variants as unknown as BuyBoxProps["variants"]}
         selectedSellingPlan={selectedSellingPlan as BuyBoxProps["selectedSellingPlan"]}
       />
-      {!porkOfferConfig(product.handle) && <>
+      {!farmFreshOfferConfig(product.handle) && !porkOfferConfig(product.handle) && <>
         <Claims />
         <Testimonials />
       </>}
