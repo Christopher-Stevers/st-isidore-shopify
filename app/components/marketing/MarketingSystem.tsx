@@ -1,3 +1,4 @@
+import {farmFreshOfferConfig} from '~/lib/farmFreshOffer';
 import {porkOfferConfig} from '~/lib/porkOffers';
 import {MarketingHero} from './MarketingHero';
 import {MarketingCuts} from './MarketingCuts';
@@ -25,7 +26,7 @@ interface MarketingSystemProps {
 
 export function MarketingSystem({offer, metafields}: MarketingSystemProps) {
   // Parse metafields into MarketingConfig format
-  const config = porkOfferConfig(offer.handle) ?? parseMarketingMetafields(metafields);
+  const config = farmFreshOfferConfig(offer.handle) ?? porkOfferConfig(offer.handle) ?? parseMarketingMetafields(metafields);
   // Sort sections by position
   const sortedSections = [...config.sections].sort(
     (a, b) => a.position - b.position,
