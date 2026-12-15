@@ -4,16 +4,16 @@ import {
 } from './marketingConfig';
 
 export const FARM_FRESH_CUTS = [
-  'Ribeye steak — 1 lb',
-  'Round steak — 2 lb',
-  'Beef burgers — 2 lb',
-  'Stew beef — 2 lb',
-  'Beef roast — 2 lb',
-  'Pork sausage — 3 lb',
-  'Smoked pork chops — 2 lb',
-  'Pork shoulder roast — 3 lb',
-  'Bacon — 1 lb',
-  'Shank bones — 0.5 lb',
+  'Ribeye steak: 1 lb',
+  'Round steak: 2 lb',
+  'Beef burgers: 2 lb',
+  'Stew beef: 2 lb',
+  'Beef roast: 2 lb',
+  'Pork sausage: 3 lb',
+  'Smoked pork chops: 2 lb',
+  'Pork shoulder roast: 3 lb',
+  'Bacon: 1 lb',
+  'Shank bones: 0.5 lb',
 ];
 
 export function farmFreshOfferConfig(
