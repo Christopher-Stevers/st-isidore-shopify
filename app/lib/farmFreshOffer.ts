@@ -4,13 +4,13 @@ import {
 } from './marketingConfig';
 
 export const FARM_FRESH_CUTS = [
-  'Ribeye steak: 1 lb',
-  'Round steak: 2 lb',
+  'Ribeye steaks (2 × approx. 8 oz)',
+  'Round steaks (2 × approx. 16 oz)',
   'Beef burgers: 2 lb',
   'Stew beef: 2 lb',
   'Beef roast: 2 lb',
   'Pork sausage: 3 lb',
-  'Smoked pork chops: 2 lb',
+  'Smoked pork chops (3 × approx. 0.75 lb)',
   'Pork shoulder roast: 3 lb',
   'Bacon: 1 lb',
   'Shank bones: 0.5 lb',
@@ -74,7 +74,7 @@ export function farmFreshOfferConfig(
       items: [
         {
           question: 'How much is in the box?',
-          answer: 'About 18.5 lbs in total. The cut weights are approximate.',
+          answer: 'About 18.75 lbs in total. The cut weights are approximate.',
         },
         {
           question: 'Are the pork chops smoked?',
