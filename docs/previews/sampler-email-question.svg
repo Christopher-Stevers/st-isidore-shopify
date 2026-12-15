@@ -6,7 +6,7 @@
 <path d="M85 340H815" stroke="#d6d3d1"/>
 <text x="85" y="390" font-size="27" font-weight="bold">Questions before you order?</text>
 <text x="85" y="430" font-size="21">Ask Chris about the cuts or delivery to your area.</text>
-<text x="85" y="480" font-size="23" font-weight="bold" text-decoration="underline">Call Chris: 519-703-6780</text>
+<text x="85" y="480" font-size="22" font-weight="bold" text-decoration="underline">Call Chris to customize your bundle: 519-703-6780</text>
 <rect x="85" y="510" width="185" height="48" rx="8" stroke="#a8a29e" fill="white"/><text x="107" y="541" font-size="21" font-weight="bold">Email Chris</text>
 <text x="85" y="600" font-size="18">Name (optional)</text><text x="465" y="600" font-size="18">Your email</text>
 <g fill="white" stroke="#a8a29e"><rect x="85" y="615" width="350" height="45" rx="8"/><rect x="465" y="615" width="350" height="45" rx="8"/><rect x="85" y="710" width="730" height="100" rx="8"/></g>

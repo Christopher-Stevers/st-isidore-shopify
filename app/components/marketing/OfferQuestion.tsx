@@ -41,7 +41,7 @@ export function OfferQuestion() {
     <div className="border-t border-stone-200 pt-5">
       <h2 className="text-lg font-semibold">Questions before you order?</h2>
       <p className="mt-1 text-sm text-stone-600">Ask Chris about the cuts or delivery to your area.</p>
-      <a href="tel:5197036780" className="mt-3 inline-block font-semibold underline underline-offset-4">Call Chris: 519-703-6780</a>
+      <a href="tel:5197036780" className="mt-3 inline-block font-semibold underline underline-offset-4">Call Chris to customize your bundle: 519-703-6780</a>
       <details className="mt-3">
         <summary className="w-fit cursor-pointer rounded-lg border border-stone-400 px-4 py-2 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Email Chris</summary>
         <form onSubmit={submit} className="mt-4 space-y-4">
