@@ -59,9 +59,8 @@ export function OfferQuestion() {
           <div hidden aria-hidden="true">
             <label>Leave this blank<input name="website" tabIndex={-1} autoComplete="off" /></label>
           </div>
-          <p className="text-xs text-stone-600">Your question goes straight to Chris by email. He’ll reply to the address you enter.</p>
           <button type="submit" disabled={status === 'sending'} className="rounded-lg bg-stone-800 px-5 py-3 font-semibold text-white hover:bg-stone-700 disabled:opacity-60">
-            {status === 'sending' ? 'Sending…' : 'Send my question'}
+            {status === 'sending' ? 'Sending…' : 'Send'}
           </button>
           <div role="status" aria-live="polite">
             {status === 'sent' && <p className="text-sm text-green-800">Thanks! Your question has been sent to Chris.</p>}

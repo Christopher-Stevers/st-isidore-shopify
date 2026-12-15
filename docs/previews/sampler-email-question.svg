@@ -11,6 +11,5 @@
 <text x="85" y="600" font-size="18">Name (optional)</text><text x="465" y="600" font-size="18">Your email</text>
 <g fill="white" stroke="#a8a29e"><rect x="85" y="615" width="350" height="45" rx="8"/><rect x="465" y="615" width="350" height="45" rx="8"/><rect x="85" y="710" width="730" height="100" rx="8"/></g>
 <text x="85" y="695" font-size="18">What would you like to know?</text><text x="100" y="740" font-size="18" fill="#78716c">For delivery questions, include your town or postal code.</text>
-<text x="85" y="840" font-size="16" fill="#57534e">Your question goes straight to Chris by email.</text><text x="85" y="862" font-size="16" fill="#57534e">He’ll reply to the address you enter.</text>
-<rect x="85" y="882" width="245" height="48" rx="8" fill="#292524"/><text x="108" y="913" font-size="21" font-weight="bold" fill="white">Send my question</text>
+<rect x="85" y="840" width="110" height="48" rx="8" fill="#292524"/><text x="108" y="871" font-size="21" font-weight="bold" fill="white">Send</text>
 </g></svg>
