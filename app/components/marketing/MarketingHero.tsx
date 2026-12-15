@@ -2,6 +2,7 @@ import {Image} from '@shopify/hydrogen';
 import type {MarketingConfig} from '~/lib/marketingConfig';
 import {AddToCartButton} from '~/components/AddToCartButton';
 import {useAside} from '../Aside';
+import {OfferQuestion} from './OfferQuestion';
 
 interface MarketingHeroProps {
   readonly offer: any;
@@ -109,6 +110,8 @@ export function MarketingHero({offer, config}: MarketingHeroProps) {
                 {config?.ctaText || 'Get yours →'}
               </a>
             )}
+
+            {offer.handle === 'farm-fresh-sampler' && <OfferQuestion />}
 
             {/* Sub-text */}
             <p className="text-sm text-gray-600">{offer.pickupDelivery}</p>
