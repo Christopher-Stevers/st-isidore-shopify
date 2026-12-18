@@ -1,7 +1,7 @@
 const BuyBoxDescription = ({description}: {description: string}) => {
   return (
     <div
-      className="bg-backdrop-500 p-4 w-full "
+      className="product-description w-full min-w-0 font-sans text-base leading-relaxed"
       dangerouslySetInnerHTML={{__html: description}}
     />
   );

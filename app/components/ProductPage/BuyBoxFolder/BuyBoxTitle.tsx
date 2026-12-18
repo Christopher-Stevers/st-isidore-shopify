@@ -1,5 +1,9 @@
 const BuyBoxTitle = ({title}: {title: string}) => {
-  return <div className="font-display text-4xl">{title}</div>;
+  return (
+    <h1 className="font-sans text-3xl font-bold leading-tight sm:text-4xl">
+      {title}
+    </h1>
+  );
 };
 
 export default BuyBoxTitle;
